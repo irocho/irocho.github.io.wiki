@@ -1,4 +1,2 @@
-Welcome to the irocho.github.io wiki!
+### Vou contar como fun facendo esto de usar github para facer blogs estáticos.
 
-Teño que aprender a volver atrás nun commit online
-Non me actualiza? Acabo de facer un commit de index.html xa na versión jekyll e non vai!!!
