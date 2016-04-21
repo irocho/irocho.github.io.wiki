@@ -8,7 +8,8 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
 * se tal describir de que vai
 * fabricar un README
 * crear un ficheiro `index.html`
-* Engadir código html, ver nota exemplo para `index.html`
+* Engadir código html, ver [[nota exemplo|exemplo para index.html sen jekyll
+]] para `index.html`
 * Commit changes
 * Mellorar con CSS
 * Crear ficheiro `css/main.css` ver nota exemplo de `main.css`
