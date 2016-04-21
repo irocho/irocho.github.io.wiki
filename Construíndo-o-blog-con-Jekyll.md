@@ -19,7 +19,7 @@ layout: default
 ```
 * Fabricar o directorio `_posts/` que vai ser onde metamos o contido de cada entrada sen preocuparnos da pinta que teña
 
-* Teclear a primeira entrada que ten que chamarse comezando pola data (outra desas esixéncias que mira ti...) `2016-04-21-nomeChulo.md`
+* Teclear a primeira entrada que ten que chamarse comezando pola data (outra desas esixencias que mira ti...) `2016-04-21-primer.md`
 ```
 ---
 layout: post
@@ -42,7 +42,7 @@ http://jmcglone.com/guides/github-pages/
 Do invento de [Jekyll](http://jekyllrb.com)
 Cómpre usar Markdown e disque [esta chuleta está estupenda](http://packetlife.net/media/library/16/Markdown.pdf)
 ```
-e tantas entradas como queiramos.
+e tantas entradas como queiramos. Se quixéramos ver a pinta que ten cómopre ir a un navegador e empregar o enderezo:https://irocho.github.io/2016/04/21/primer.html
 
 * Creamos un directorio que se chame `blog`  que vai facer de táboa de contidos.
 
