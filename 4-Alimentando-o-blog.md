@@ -1,8 +1,8 @@
 Xa creamos a infraestructura de Jekyll que vos contei nas páxinas anteriores,... de verdade xa está feito?
 
-[[Preparar a infraestructura para traballar con Jekyll|Preparar a infraestructura para traballar con Jekyll]]
+[[2 Preparar a infraestructura para traballar con Jekyll| 2 Preparar a infraestructura para traballar con Jekyll]]
 
-[[Construíndo o blog con Jekyll|Construíndo o blog con Jekyll]]
+[[3 Construíndo o blog con Jekyll| 3 Construíndo o blog con Jekyll]]
 
 Agora vai vir o mellor que é a chicha; ter onde poñer algo no blog. 
 
