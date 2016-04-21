@@ -15,14 +15,16 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
 * Crear ficheiro css/main.css ver nota exemplo de main.css
 * Commit changes
 * Para que o .html use o .css cómpre engadir na cabeceira do index.html:
-    `<!DOCTYPE html>
+    ``` 
+<!DOCTYPE html>
 <html>
  <head>
-  <title>Hank Quinlan, Horrible Cop</title>
-  <!-- link to main stylesheet -->
+  <title>i-rochiño no título da xanela</title>
+  <!-- para que esta páxina empregue o ficheiro main.css -->
   <link rel="stylesheet" type="text/css" href="/css/main.css">
  </head>
- <body>`
+ <body>
+```
 
 
  Fixen consultando esta [páxina estupenda](http://jmcglone.com/guides/github-pages/)
