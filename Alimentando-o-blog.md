@@ -4,7 +4,7 @@ Agora vai vir o mellor que é a chicha; ter algo que poñer no blog.
 
 Cada entrada no blog é un ficheiro. O ficheiro de cada entrada irá dentro da carpeta que xa temos fabricada e que chamamos `_posts`
 
-### Entrada no blog 
+### Publicar no blog 
 
 Resulta que hai que seguir unha regra nos nomes deses ficherios: teñen que chamarse comezando pola data (outra desas esixencias que mira ti...) algo así como:
 
