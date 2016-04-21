@@ -1,6 +1,6 @@
 
 
-* Crear un arquivo novo que se ten que chamar  `.gitignore'  e contén esta cutre liña:
+* Crear un arquivo novo que se ten que chamar  `.gitignore`  e contén esta cutre liña:
 
 `_site/`
 
