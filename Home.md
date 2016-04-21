@@ -1,6 +1,6 @@
  **Vou contar como fun facendo esto de usar github para facer blogs estáticos.**
 
-O asunto é que teño conta en *github* e podo usala cual cutre servidor a URL. Co meu nome de usuario tería un enderezo web coa pinta:
+O asunto é que teño conta en *github* e podo usala cual cutre servidor web. Co meu nome de usuario teño un URI coa pinta:
 
 `nomeUsuario.github.io`
 
