@@ -1,5 +1,5 @@
 Supoñendo que sabemos algo de etiquetas de html podemos abrir un repositorio novo que se ten que chamar coma o noso nome de usuario (vai ti saber a razón) e despois crear dentro os ficheiros .html que nos pete.
-Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
+Eso si... non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
 
 ### Paseniño:
 
