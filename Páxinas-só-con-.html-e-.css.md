@@ -11,10 +11,11 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
 * Engadir código html, ver [[nota exemplo|exemplo para index.html sen jekyll ]] para `index.html`
 * Commit changes
 * Mellorar con CSS
-* Crear ficheiro `css/main.css` ver nota exemplo de `main.css`
+* Crear ficheiro `css/main.css` ver [[nota exemplo|exemplo de main.css]] de `main.css`
 * Commit changes
 * Para que o .html use o .css cómpre engadir na cabeceira do `index.html`:
-    ``` 
+
+``` 
 <!DOCTYPE html>
 <html>
  <head>
@@ -24,6 +25,7 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
  </head>
  <body>
 ```
+
 Momento de cotillear no navegador en:
 
 `https://irocho.github.io/index.html`
