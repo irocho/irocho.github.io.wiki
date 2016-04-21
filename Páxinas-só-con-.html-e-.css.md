@@ -3,14 +3,14 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
 
 ### Paseniño:
 
-* Abrir conta en github p.e. irocho.github.com
-* crear repositorio co nome irocho.github.io
+* Abrir conta en github p.e. `irocho.github.com`
+* crear repositorio que ten que ter o nome `irocho.github.io`
 * se tal describir de que vai
 * fabricar un README
 * crear un ficheiro index.html
 * Engadir código html, ver nota exemplo para index.html
 * Commit changes
-* Cotillear en  irocho.github.io
+* Cotillear no navegador en irocho.github.io
 * Mellorar con CSS
 * Crear ficheiro css/main.css ver nota exemplo de main.css
 * Commit changes
