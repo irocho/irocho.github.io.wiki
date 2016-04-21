@@ -3,7 +3,7 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
 
 ### Paseniño:
 
-* Abrir conta en github p.e. `irocho.github.com`
+* Abrir conta en github e poñer un nome de usuario p.e. `irocho`
 * crear repositorio que ten que ter o nome `irocho.github.io`
 * se tal describir de que vai
 * fabricar un README
