@@ -7,14 +7,13 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
 * crear repositorio que ten que ter o nome `irocho.github.io`
 * se tal describir de que vai
 * fabricar un README
-* crear un ficheiro index.html
-* Engadir código html, ver nota exemplo para index.html
+* crear un ficheiro `index.html`
+* Engadir código html, ver nota exemplo para `index.html`
 * Commit changes
-* Cotillear no navegador en irocho.github.io
 * Mellorar con CSS
-* Crear ficheiro css/main.css ver nota exemplo de main.css
+* Crear ficheiro `css/main.css` ver nota exemplo de `main.css`
 * Commit changes
-* Para que o .html use o .css cómpre engadir na cabeceira do index.html:
+* Para que o .html use o .css cómpre engadir na cabeceira do `index.html`:
     ``` 
 <!DOCTYPE html>
 <html>
@@ -25,6 +24,8 @@ Claro non queda outra que enlazalos a pelo poñendo ligazóns duns ós outros.
  </head>
  <body>
 ```
+Momento de cotillear no navegador en:
 
+`https://irocho.github.io/index.html`
 
  Fixen consultando esta [páxina estupenda](http://jmcglone.com/guides/github-pages/)
