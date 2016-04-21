@@ -47,7 +47,7 @@ E onde temos unha páxina podemos ter outra e outra...... é dicir, un ficheiro 
 
 Se temos moitas páxinas Jekyll xa se foi encargando de facer o listado de páxinas que temos (lembrades que para eso fixemos a carpeta `blog`. Se queremos ver as ligazóns con todas as entradas que levamos feitas, teclearemos:
 
-`https://irocho.github.io/blog``
+`https://irocho.github.io/blog`
 
 A cousa vai indo con xeito, ou?
 
