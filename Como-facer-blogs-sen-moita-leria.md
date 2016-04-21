@@ -10,6 +10,8 @@ Pódese facer xeito cutre, ou sexa, un `ficheiro.html` e podo visitalo tecleando
 
 Tendo só unha páxina e sabendo un chisco de html, xa está!
 
-Mira ti a coña que ten ter unha soa páxina... polo que se alguén quere unha presiña delas abonda con que se moleste enlazando aquí e alá tipo `<a href="nomeUsuario.github.io/ficheiro.html>pringao</a>``
+Mira ti a coña que ten ter unha soa páxina... polo que se alguén quere unha presiña delas abonda con que se moleste enlazando aquí e alá tipo
+
+ `<a href="nomeUsuario.github.io/ficheiro.html>pringao</a>``
 
 Pero non!!!!, xa que chegamos ata aquí mellor ir indo... ata chegar a Jekyll que é ata onde dou chegado.
