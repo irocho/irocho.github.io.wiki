@@ -1,6 +1,6 @@
-## Moi paseniño: 
+Comezamos pola pinta xeral que van ter todas as páxinas do blog.
 
-Comezamos pola pinta xeral que van ter todas as páxinas do blog:
+### Moi paseniño: 
 
 * Crear un arquivo novo que se ten que chamar  `.gitignore`  e contén esta cutre liña:
 
