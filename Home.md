@@ -15,3 +15,5 @@ Mira ti a coña que ten ter unha soa páxina... polo que se alguén quere unha p
  `<a href="https://nomeUsuario.github.io/ficheiro.html>pringao</a>``
 
 Pero non!!!!, xa que chegamos ata aquí mellor ir indo... ata chegar a Jekyll que é ata onde dou chegado.
+
+Ben sei que unhas  imaxes..... 
