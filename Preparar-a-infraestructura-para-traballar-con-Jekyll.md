@@ -1,4 +1,4 @@
-
+Comezamos pola pinta xeral que van ter todas as páxinas do blog:
 
 * Crear un arquivo novo que se ten que chamar  `.gitignore`  e contén esta cutre liña:
 
@@ -11,7 +11,7 @@ name: i-rochiño
 markdown kramdown
 ```
 
-* Fabricar o directorio chamado `_layouts` e meter dentro o ficheiro `default.html` que vén sendo o que van ter en común todas as páxinas do blog:
+* Fabricar o directorio chamado `_layouts` e meter dentro o ficheiro `default.html` Aquí determinamos o que van ter en común todas as páxinas do blog: unha liña a modo de barra de navegación e un pe de páxina para que se relacionen por correo:
 
 ```
 <!DOCTYPE  html>
@@ -26,8 +26,6 @@ markdown kramdown
 <ul>
 <li><a href="irocho.wordpress.com">Páxina principal de i-rochiño </a></li>
 <li><a href="https://medium.com/irocho-en-frances">Páxina de francés</a></li>
-<li><a href="/cv">CV</a></li>
-<li><a href="/blog">Blog</a></li>
 </ul>
 </nav>
 <div class="container">
@@ -43,8 +41,10 @@ markdown kramdown
 </footer>
 </body>
 </html>
-````
-* Podemos empregar o esquelete anterior e modificar index.html de tal xeito que teña só o seu contido propio:
+```
+Esto é o que vai ir sempre, o esquelete do blog. O que aporta cada páxina vai ir xusto aí onde pon `{{ content }}`
+
+* Xogamos para empregar o esquelete anterior e facer un `index.html` de tal xeito que teña só o seu contido propio, abonda con teclear:
 ```
 ---
 layout: default
@@ -61,3 +61,9 @@ Every time you commit a file that specifies layout: default at the top, Jekyll w
 {{ content}}
  in_layouts/default.html with the contents of the committed file. Awesome!
 ```
+
+Por suposto que queremos ver no navegador a pinta que ten:
+
+`http://irocho.github.io/index.html`
+
+
