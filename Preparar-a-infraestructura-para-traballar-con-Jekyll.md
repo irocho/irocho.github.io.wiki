@@ -11,7 +11,7 @@ name: i-rochiño
 markdown kramdown
 ```
 
-* Fabricar o directorio chamado `_layouts` e meter dentro o ficheiro `default.html` que vén sendo o esquelete:
+* Fabricar o directorio chamado `_layouts` e meter dentro o ficheiro `default.html` que vén sendo o que van ter en común todas as páxinas do blog:
 
 ```
 <!DOCTYPE  html>
