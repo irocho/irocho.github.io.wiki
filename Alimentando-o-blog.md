@@ -1,5 +1,8 @@
 Xa creamos a infraestructura de Jekyll que vos contei nas páxinas anteriores,... de verdade xa está feito?
 
+[[Preparar a infraestructura para traballar con Jekyll|Preparar a infraestructura para traballar con Jekyll]]
+
+[[Construíndo o blog con Jekyll|Construíndo o blog con Jekyll]]
 Agora vai vir o mellor que é a chicha; ter algo que poñer no blog. 
 
 Cada entrada no blog é un ficheiro. O ficheiro de cada entrada irá dentro da carpeta que xa temos fabricada e que chamamos `_posts`
