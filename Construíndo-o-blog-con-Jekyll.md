@@ -17,9 +17,9 @@ layout: default
   {{ content }}
 </div>
 ```
-* Fabricar o directorio `_posts/` que vai ser onde metamos o contido de cada entrada sen preocuparnos da pinta que teña
+* Fabricamos o directorio `_posts/` que vai ser onde metamos o contido de cada entrada sen preocuparnos da pinta que teña
 
-* Teclear a primeira entrada que ten que chamarse comezando pola data (outra desas esixencias que mira ti...) `2016-04-21-primer.md`
+* Tecleamos a primeira entrada que ten que chamarse comezando pola data (outra desas esixencias que mira ti...) `2016-04-21-primer.md`
 ```
 ---
 layout: post
