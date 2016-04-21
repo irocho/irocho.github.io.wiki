@@ -1,4 +1,4 @@
-
+```
 body {
     margin: 60px auto;
     width: 70%;
@@ -42,3 +42,4 @@ ul.posts {
 ul.posts li {
     list-style: none;
 }
+```
