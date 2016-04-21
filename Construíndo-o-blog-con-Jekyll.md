@@ -1,7 +1,7 @@
 Xa vimos como crear parte da infraestructura de Jekyll.
 Definimos a pinta que vai ter o noso blog pero agora temos que teclear a chicha do asunto, é dicir onde metemos as entradas do blog? como chegar a elas?
 
-Imos crear a carpeta onde ir metendo os nosos post e outra que sexa a encargada de facer un listado con eles e facer as ligazóns para ir dun ó outro.
+Imos crear a carpeta onde ir metendo os nosos post e outra que sexa a encargada de facer un listado con eles e facer as ligazóns para ir dun ó outro, asi...en automático sen que nos enteremos.
 
 ### Paseniño:
 
