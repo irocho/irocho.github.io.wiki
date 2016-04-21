@@ -49,6 +49,6 @@ Se temos moitas páxinas Jekyll xa se foi encargando de facer o listado de páxi
 
 `https://irocho.github.io/blog``
 
-A cousa vaise indo con xeito, ou?
+A cousa vai indo con xeito, ou?
 
 
