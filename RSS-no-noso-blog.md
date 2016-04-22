@@ -35,7 +35,7 @@ layout: feed
 ```
 
 
-* Na plantilla que está carpeta `_layouts` temos o ficheiro `defaults.html`. Se lembrades era o que chamamos o esquelete dos nosos posts. Imos engadir no pe de páxina unha ligazón para quen queira subscribirse ó noso blog. Debería quedar algo así:
+* Na plantilla que está carpeta `_layouts` temos o ficheiro `defaults.html`. Se lembrades [[era o que chamamos o esquelete|2 Preparar a infraestructura para traballar con Jekyll]] dos nosos posts. Imos engadir no pe de páxina unha ligazón para quen queira subscribirse ó noso blog. Debería quedar algo así:
 
 ```
 <footer>
