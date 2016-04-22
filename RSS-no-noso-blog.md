@@ -2,7 +2,7 @@ O noso blog é tan chulo que calquera vaise querer subscribir a el e empregar o 
 
 ### Paseniño
 
-Creamos na carpeta `blog/`un ficheiro chamado `atom.xml` co código:
+* Creamos na carpeta `blog/`un ficheiro chamado `atom.xml` co código:
 ```
 ---
 layout: feed
@@ -35,7 +35,7 @@ layout: feed
 ```
 
 
-Na plantilla que está carpeta `_layouts` temos o ficheiro `defaults.html`. Se lembrades era o que chamamos o esquelete dos nosos posts. Imos engadir no pe de páxina unha ligazón para quen queira subscribirse ó noso blog. Debería quedar algo así:
+* Na plantilla que está carpeta `_layouts` temos o ficheiro `defaults.html`. Se lembrades era o que chamamos o esquelete dos nosos posts. Imos engadir no pe de páxina unha ligazón para quen queira subscribirse ó noso blog. Debería quedar algo así:
 
 ```
 <footer>
