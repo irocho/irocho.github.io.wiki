@@ -8,36 +8,3 @@ e as entradas do blog terán de URL:
 
 ` http://username.github.io/blog/YYYY/MM/DD/nomePost`
 
-### Engadir RSS
-
-Creamos na carpeta `blog/`un ficheiro chamado `atom.xml` co código:
-```
----
-layout: feed
----
-<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-
-	<title>RSS para o blog de i-rochiño</title>
-	<link href="http://irocho.github.io/blog/atom.xml" rel="self"/>
-	<link href="http://irocho.github.io/blog"/>
-	<updated>{{ site.time | date_to_xmlschema }}</updated>
-	<id>http://irocho.github.io/blog</id>
-	<author>
-		<name>i-rochiño</name>
-		<email>irocho.profe@gmail.com</email>
-	</author>
-
-	{% for post in site.posts %}
-		<entry>
-			<title>{{ post.title }}</title>
-			<link href="http://irocho.github.io{{ post.url }}"/>
-			<updated>{{ post.date | date_to_xmlschema }}</updated>
-			<id>http://irocho.github.io/{{ post.id }}</id>
-			<content type="html">{{ post.content | xml_escape }}</content>
-		</entry>
-	{% endfor %}
-
-</feed>
-
-```
