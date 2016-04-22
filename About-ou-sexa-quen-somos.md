@@ -21,6 +21,6 @@ title: Que é eso de i-rochiño?
  ```
 * Para que esta páxina estea no esquelete e saia sempre abonda con poñer no ficheiro `default.html`da carpeta `_layouts` alá onde `<footer>`
 ```
-<li><a href="about">Quen somos</a></li>
+<li><a href="/about">Quen somos</a></li>
  ```
 e xa localiza que o que ten que mostrar é o que hai nesa carpeta
