@@ -1,4 +1,4 @@
-A tradición di que un debe presentarse nos blogs tendo unha  páxina que se chame About ou a súa tradución.
+A tradición di que un debe presentarse nos blogs tendo unha  páxina que se chame _About_ ou a súa tradución.
 ### Paseniño
 
 * Facemos unha carpeta chamada `about` 
