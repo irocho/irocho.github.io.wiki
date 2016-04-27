@@ -1,7 +1,7 @@
-Consultando esta páxina vou facer o que di para engadir un sitemap:
-```https://help.github.com/articles/sitemaps-for-github-pages/``
+Consultando[esta páxina](https://help.github.com/articles/sitemaps-for-github-pages/)vou facer o que di para engadir un sitemap fabricando o ficheiro ``irocho.github.io/sitemap.xml```
+co contido:
 
-'''
+``` 
 ---
 ---
 <?xml version="1.0" encoding="UTF-8"?>
