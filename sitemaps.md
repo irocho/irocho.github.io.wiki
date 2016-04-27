@@ -3,8 +3,8 @@ co contido:
 
 ```
 gems:
-  - jekyll-sitemap```
-
+  - jekyll-sitemap
+```
 
 daquela fabricará sitemap.xml automaticamente.
 
