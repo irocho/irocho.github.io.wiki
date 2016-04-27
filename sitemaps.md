@@ -1,6 +1,12 @@
-Consultando [esta páxina](https://help.github.com/articles/sitemaps-for-github-pages/) vou facer o que di para engadir un sitemap fabricando o ficheiro ``irocho.github.io/sitemap.xml```
+Consultando [esta páxina](https://help.github.com/articles/sitemaps-for-github-pages/) vou facer o que di para engadir un sitemap ``irocho.github.io/sitemap.xml```
 co contido:
+`gems:`
+  `- jekyll-sitemap`
 
+
+daquela fabricará sitemap.xml automaticamente.
+
+Se quero facelo a man:
 ``` 
 ---
 ---
