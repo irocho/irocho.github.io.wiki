@@ -13,7 +13,7 @@ name: i-rochiño
 markdown kramdown
 ```
 
-* Fabricar o directorio chamado `_layouts` e meter dentro o ficheiro `default.html` Aquí determinamos o que van ter en común todas as páxinas do blog: unha liña a modo de barra de navegación e un pe de páxina para que se relacionen por correo:
+* Fabricar o directorio chamado `_layouts` e meter dentro o ficheiro `default.html` Aquí determinamos o que van ter en común todas as páxinas do blog: unha liña a modo de barra de navegación e un pe de páxina:
 
 ```
 <!DOCTYPE  html>
