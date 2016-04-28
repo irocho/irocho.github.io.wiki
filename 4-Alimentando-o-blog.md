@@ -46,7 +46,7 @@ Do invento de [Jekyll](http://jekyllrb.com)
 
  Se quixéramos ver só esta páxina web cómpre ir a un navegador e empregar o enderezo:
 
-`https://irocho.github.io/2016/04/21/primer.html`
+`https://irocho.github.io/blog/2016/04/21/primer.html`
 
 E onde temos unha páxina podemos ter outra e outra...... é dicir, un ficheiro e outro, e outro,...
 
