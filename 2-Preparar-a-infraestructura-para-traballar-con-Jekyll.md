@@ -16,33 +16,41 @@ markdown kramdown
 * Fabricar o directorio chamado `_layouts` e meter dentro o ficheiro `default.html` Aquí determinamos o que van ter en común todas as páxinas do blog: unha liña a modo de barra de navegación e un pe de páxina:
 
 ```
-<!DOCTYPE  html>
+<!DOCTYPE html>
 <html>
-<head>
-    <title>{{ page.title }}</title>
-    <!-- link to main stylesheet -->
-    <link rel="stylesheet" type="text/css" href="/css/main.css">
-</head>
-<body>
-<nav>
-<ul>
-<li><a href="irocho.wordpress.com">Páxina principal de i-rochiño </a></li>
-<li><a href="https://medium.com/irocho-en-frances">Páxina de francés</a></li>
-</ul>
-</nav>
-<div class="container">
+	<head>
+	<title>{{ page.title }}</title>
+		<!-- link to main stylesheet -->
+		<link rel="stylesheet" type="text/css" href="/css/main.css">
+	</head>
+	<body>
+		<img src="/imaxes/logo.png" alt="" />
+		<hr>
+		<nav>
+    		<ul>
+        		<li><a href="irocho.wordpress.com">Páxina principal de i-rochiño </a></li>
+	        	<li><a href="https://medium.com/irocho-en-frances">Páxina de francés</a></li>
+        		<li><a href="/cv">CV</a></li>
+        		<li><a href="/blog">Visita o noso Blog estático</a></li>
+    		</ul>
+		</nav>
+		<hr>
+		<div class="container">
 
-{{ content }}
-
-</div><!-- /.container -->
-<footer>
-<ul>
-<li><a href="mailto:irocho.profe@gmail.com">correo electrónico</a></li>
-<li><a href="https://github.com/irocho">github</a></li>
-</ul>
-</footer>
-</body>
+    	{{ content }}
+		<br>
+		</div><!-- /.container -->
+		<footer>
+    		<ul>
+        		<li><a href="mailto:irocho.profe@gmail.com">correo electrónico</a></li>
+        		<li><a href="https://github.com/irocho">github</a></li>
+        		<li><a href="http://irocho.github.io/blog/atom.xml">Subscribirse con RSS</a></li>
+        		<li><a href="/about">Quen somos</a></li>
+			</ul>
+		</footer>
+	</body>
 </html>
+
 ```
 Esto é o que vai ir sempre, o esquelete do blog. O que aporta cada páxina vai ir xusto aí onde pon `{{ content }}`
 
