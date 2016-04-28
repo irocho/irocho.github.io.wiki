@@ -1,7 +1,13 @@
 Comezamos pola pinta xeral que van ter todas as páxinas do blog.
 
-### Moi paseniño: 
+###Ingredientes:
+* ficheiro _config.yml
+* directorio _layouts
+* ficheiro defaults.html
+* index.html do blog
+* ficheiro .gitignore
 
+### Moi paseniño: 
 
 * Crear un arquivo novo que se ten que chamar `_config.yml` que vai ser:
 
