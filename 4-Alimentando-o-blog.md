@@ -29,14 +29,17 @@ debería verse modificando:
 * guións por barras
 * .md por .html
 
-Ou sexa:
-[https://irocho.github.io/2016/04/21/primer.html](https://irocho.github.io/2016/04/21/primer.html)
-Agora si, ou?
+
+[Fai clic aquí](https://irocho.github.io/blog/2016/04/21/primer.html)
+
+![Cando sexa maior haberá unha imaxe aquí mismamente](/imaxes/logo.png)
+
+Fixen todo esto coa axuda da [estupenda chuleta](http://packetlife.net/media/library/16/Markdown.pdf)
 
 Fixen todo esto coa axuda do estupendo
 http://jmcglone.com/guides/github-pages/
 Do invento de [Jekyll](http://jekyllrb.com)
-Cómpre usar Markdown e disque [esta chuleta está estupenda](http://packetlife.net/media/library/16/Markdown.pdf)
+
 ```
 
 ### Ver unha entrada
