@@ -70,7 +70,8 @@ title: index de i-rochiño
 <p>Proba de organización da loxística de i-rochiño</p>
 <p>Polo de agora temos as páxinas que vedes arriba </p>
 seguindo a <a href="http://jmcglone.com/guides/github-pages/"> http://jmcglone.com/guides/github-pages/</a>
-</div><!-- /.blurb -->
+</div>
+<!-- /.blurb -->
 Every time you commit a file that specifies layout: default at the top, Jekyll will magically generate the full HTML document by replacing
 {{ content}}
  in_layouts/default.html with the contents of the committed file. Awesome!
@@ -79,9 +80,6 @@ Every time you commit a file that specifies layout: default at the top, Jekyll w
 
 `_site/`
 
-Por suposto que queremos ver no navegador a pinta que ten:
-
-`http://irocho.github.io/index.html`
 
 ![previo]( http://irocho.github.io/imaxes/Captura de pantalla de 2016-04-21 09:14:42.png )
 
