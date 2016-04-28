@@ -4,7 +4,7 @@ Xa creamos a infraestructura de Jekyll que vos contei nas páxinas anteriores,..
 
 [[3 Construíndo o blog con Jekyll| 3 Construíndo o blog con Jekyll]]
 
-[[Usar carpeta blog/ na URI | Usar carpeta blog na URI]]
+[[Usar carpeta blog/ na URI | Usar carpeta blog  na URI]]
 
 Agora vai vir o mellor que é a chicha; ter onde poñer algo no blog. 
 
