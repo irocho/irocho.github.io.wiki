@@ -6,5 +6,3 @@ En Markdown abonda con poñer:
 ```
 ![unha imaxe aquí mismamente](/imaxes/logo.png)
 ```
-Velaí vai:
-![ imaxe aquí ](../imaxes/logo.png)
