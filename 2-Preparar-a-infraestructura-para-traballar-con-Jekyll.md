@@ -2,9 +2,6 @@ Comezamos pola pinta xeral que van ter todas as páxinas do blog.
 
 ### Moi paseniño: 
 
-* Crear un arquivo novo que se ten que chamar  `.gitignore`  e contén esta cutre liña:
-
-`_site/`
 
 * Crear un arquivo novo que se ten que chamar `_config.yml` que vai ser:
 
@@ -72,6 +69,9 @@ Every time you commit a file that specifies layout: default at the top, Jekyll w
 {{ content}}
  in_layouts/default.html with the contents of the committed file. Awesome!
 ```
+* Crear un arquivo novo que se ten que chamar  `.gitignore`  e contén esta cutre liña:
+
+`_site/`
 
 Por suposto que queremos ver no navegador a pinta que ten:
 
