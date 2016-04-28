@@ -26,8 +26,8 @@ Eso si... non queda outra que enlazalos a pelo poñendo ligazóns duns ós outro
  <body>
 ```
 
-Momento de cotillear no navegador en:
+Xa teño a portada!!! momento de cotillear no navegador en:
 
-`https://irocho.github.io/index.html`
+`https://irocho.github.io`
 
  Fixen consultando esta [páxina estupenda](http://jmcglone.com/guides/github-pages/)
