@@ -76,4 +76,5 @@ Por suposto que queremos ver no navegador a pinta que ten:
 
 `http://irocho.github.io/index.html`
 
+![previo]( irocho.github.io/imaxes/Captura de pantalla de 2016-04-21 09:14:42.png )
 
