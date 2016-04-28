@@ -16,4 +16,5 @@ Mira ti a coña que ten ter unha soa páxina... polo que se alguén quere unha p
 
 Pero non!!!!, xa que chegamos ata aquí mellor ir indo... ata chegar a Jekyll que é ata onde dou chegado.
 
-![irocho.github.io](/imaxes/nome.png)
+[[https://github.com/irocho/irocho.githun.io/blob/master/imaxes/nome.png|alt=paso1]]
+
