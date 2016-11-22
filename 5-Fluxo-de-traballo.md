@@ -13,7 +13,6 @@ title: "Non esquecer a data correcta"
 date: 2016-04-21
 ---
 ```
-
 Como son masoca  busco a carpeta irocho.github.io/ e entro nela. Cada vez que queira gardar unha versión tecleo no terminal:
 
 ```
@@ -22,4 +21,3 @@ git commit -m "versión estupenda"
 git push
 git status
 ```
-
