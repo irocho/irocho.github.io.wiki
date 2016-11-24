@@ -1,4 +1,4 @@
-Teño uns ficherios de texto e quero publicalos en Jekyl sen ter que copiar e pegar. Podo importalos. Preciso facer:
+Teño uns ficherios de texto e quero publicalos en Jekyll sen ter que copiar e pegar. Podo importalos. Preciso facer:
 
 1. Crear un plugin e a súa carpeta para poder chamar ficheiros 
 
