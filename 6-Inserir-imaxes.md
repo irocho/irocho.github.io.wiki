@@ -17,6 +17,8 @@ ou ben en Markdown:
 
 ### Para que formen parte da plantilla:
 
+p.e. as frechas maila casiña:
+
 Modificar o ficheiro `_layout/defaults.html` para que quede:
 
 ```
