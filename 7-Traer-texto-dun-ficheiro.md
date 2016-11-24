@@ -1,5 +1,14 @@
+Teño uns ficherios de texto e quero publicalos en Jekyl sen ter que copiar e pegar. Podo importalos.Preciso facer:
+1. Crear un plugin e a súa carpeta para poder chamar ficheiros 
+2. Crear unha carpeta onde metelos
+3. Crear un ficheiro co formato de Jekyll onde sempre
+4. Engadir a liña {% markdown test.md %}
+
+Imos paseniño:
+
 Cómpre fabricar a carpeta ``_include/``
-Engadir alí os ficheiros.md que nos pete. Vale que sexan textos sen cabeceira nen nada
+
+Engadir alí os ficheiros.md que nos pete. Vale que sexan textos sen cabeceira nen nada.
 Chamalos dende un 2016-11-21-ficheiro.md que estea en ``_posts/``
 A chamada faise:
 ```
@@ -11,6 +20,30 @@ date: 2016-11-24
 
 {% markdown test.md %}
 ```
-
-
+Para poder facer esta chamada teño que crear o directorio ``_plugins`` e meter nel un ficheiro chamado ``markdown.rb`` que ten o contido:
+```
+=begin
+  Jekyll tag to include Markdown text from _includes directory preprocessing with Liquid.
+  Usage:
+    {% markdown <filename> %}
+  Dependency:
+    - kramdown
+=end
+module Jekyll
+  class MarkdownTag < Liquid::Tag
+    def initialize(tag_name, text, tokens)
+      super
+      @text = text.strip
+    end
+    require "kramdown"
+    def render(context)
+      tmpl = File.read File.join Dir.pwd, "_includes", @text
+      site = context.registers[:site]
+      tmpl = (Liquid::Template.parse tmpl).render site.site_payload
+      html = Kramdown::Document.new(tmpl).to_html
+    end
+  end
+end
+Liquid::Template.register_tag('markdown', Jekyll::MarkdownTag)
+```
 
