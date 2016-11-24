@@ -6,7 +6,7 @@ Teño uns ficherios de texto e quero publicalos en Jekyl sen ter que copiar e pe
 
 3. Crear un ficheiro co formato de Jekyll onde sempre e engadirlle a liña {% markdown proba.txt %}
 
-Imos paseniño:
+### Imos paseniño:
 
 Cómpre fabricar a carpeta ``_include/``
 
