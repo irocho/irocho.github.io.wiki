@@ -18,9 +18,14 @@ A chamada faise:
 layout: post
 title: "Traio ficheiro de só texto"
 date: 2016-11-24
+plugin: markdown.rb
 ---
 
-{% markdown test.md %}
+<div class="tab">
+    {% capture my-include %}{% include test.md %}{% endcapture %}
+    {{ my-include | markdownify }}
+</div>
+
 ```
 Para poder facer esta chamada teño que crear o directorio ``_plugins`` e meter nel un ficheiro chamado ``markdown.rb`` que ten o contido:
 ```
