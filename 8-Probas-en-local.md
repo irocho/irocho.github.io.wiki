@@ -7,4 +7,5 @@ ou ben
 `$ bundle exec jekyll serve`
 
 Visualizar nun navegador con [http://localhost:4000/](http://localhost:4000/) 
+
 Actualizar a cada rato: caché de Chrome coñazo
