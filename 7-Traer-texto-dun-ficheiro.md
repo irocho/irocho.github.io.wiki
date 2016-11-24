@@ -1,18 +1,16 @@
-Teño uns ficherios de texto e quero publicalos en Jekyl sen ter que copiar e pegar. Podo importalos.Preciso facer:
+Teño uns ficherios de texto e quero publicalos en Jekyl sen ter que copiar e pegar. Podo importalos. Preciso facer:
 
 1. Crear un plugin e a súa carpeta para poder chamar ficheiros 
 
-2. Crear unha carpeta onde metelos
+2. Crear unha carpeta onde meter ficheiros de texto tipo _proba.txt_
 
-3. Crear un ficheiro co formato de Jekyll onde sempre
-
-4. Engadir a liña {% markdown test.md %}
+3. Crear un ficheiro co formato de Jekyll onde sempre e engadirlle a liña {% markdown proba.txt %}
 
 Imos paseniño:
 
 Cómpre fabricar a carpeta ``_include/``
 
-Engadir alí os ficheiros.md que nos pete. Vale que sexan textos sen cabeceira nen nada.
+Engadir alí os _proba.txt_ que nos pete. Vale que sexan textos sen cabeceira nen nada.
 Chamalos dende un _2016-11-21-ficheiro.md_ que estea en ``_posts/``
 A chamada faise:
 ```
