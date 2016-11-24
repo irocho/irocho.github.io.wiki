@@ -6,9 +6,14 @@ Engadimos aí as imaxes que imos ir metendo.
  
 empregando Markdown cómpre teclear a url do blog e poñer o nome da carpeta onde vai. Un exemplo: o debuxiño capas.png está na carpeta *imaxes/* e quero que se non se visualiza apareza o texto "_Situación do sistema operativo_". 
 
-Terei que engadir no post a liña:
+Terei que engadir no post a liña de html:
 
 ``![Situación do sistema operativo]({{http://irocho.github.io/}}/imaxes/capas.png)``
+
+ou ben en Markdown:
+```
+![unha imaxe aquí mismamente](/imaxes/logo.png)
+```
 
 ### Para que formen parte da plantilla:
 
