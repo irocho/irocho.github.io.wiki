@@ -6,7 +6,7 @@ Estupenda [esta páxina con vídeo e todo](http://jekyll.tips/jekyll-casts/intro
 
 ### Paseniño:
 
-Crear na carpeta `layouts/` o ficheiro `_layouts/page.html` que teña o contido:
+Crear na carpeta `_layouts/` o ficheiro `_layouts/page.html` que teña o contido:
 ```
 ---
 layout: default
@@ -16,7 +16,7 @@ layout: default
 </div>
 
 ```
-Crear na carpeta `layouts/` o ficheiro `_layouts/som.html` co seguinte contido:
+Crear na carpeta `_layouts/` o ficheiro `_layouts/som.html` co seguinte contido:
 
 ```
 ---
