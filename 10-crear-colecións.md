@@ -1,0 +1,61 @@
+Xa sabemos facer [páxinas soltas](https://github.com/irocho/irocho.github.io/wiki/1-P%C3%A1xinas-s%C3%B3-con-.html-e-.css) e tamén [montar un blog](https://github.com/irocho/irocho.github.io/wiki/3-Constru%C3%ADndo-o-blog-con-Jekyll).
+
+Agora queremos ter nunha carpeta unha chea de ficheiros sobre un tema, un índice para visitar cada páxina e unha pinta semellante para todos. Precisamos **colecións**.
+
+Estupenda [esta páxina con vídeo e todo](http://jekyll.tips/jekyll-casts/introduction-to-collections/)
+
+### Paseniño:
+
+Crear na carpeta `layouts/` o ficheiro `_layouts/page.html` que teña o contido:
+```
+---
+layout: default
+---
+<div class="container page">
+	{{ content }}
+</div>
+
+```
+Crear na carpeta `layouts/` o ficheiro `_layouts/som.html` co seguinte contido:
+
+```
+---
+layout: page
+---
+<div class="som">
+  <h2>{{ page.title }}</h2>
+
+  <div class="blog-post spacing">
+    {{ content }}
+  </div>
+</div>
+
+```
+Fabricar unha carpeta (con _ antes do nome) onde van ir os ficheiros, eu chameina `_som/`
+Meter nela os ficheiros.md coa cabeceira:
+```
+---
+layout: som
+title: Introdución
+---
+
+Tal cual aquí vai o contido
+```
+Facer o índice da coleción: no directorio raíz `som.html`que será:
+```
+---
+layout: page
+title: som
+---
+{% for som in site.som %}
+	<div class="som">
+	   <h2><a href="{{ som.url }}">{{ som.title }}</a></h2>
+	</div>
+{% endfor %}
+```
+Facer un [git](https://github.com/irocho/irocho.github.io/wiki/9-Traballar-en-GitHub) e se tal levantar o [servidor local](https://github.com/irocho/irocho.github.io/wiki/8-Probas-en-local) ou ver en[http://irocho.github.io/som](http://irocho.github.io/som). Nótese que non se precisa poñer o .html ó final
+
+
+
+
+
