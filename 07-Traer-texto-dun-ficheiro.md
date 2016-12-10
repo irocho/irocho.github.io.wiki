@@ -1,3 +1,5 @@
+_Se son moitos os ficheiros pensar a idea de [facer colecións](https://github.com/irocho/irocho.github.io/wiki/10-Crear-coleci%C3%B3ns)_
+
 Teño uns ficherios de texto e quero publicalos en Jekyll sen ter que copiar e pegar. Podo importalos. Preciso facer:
 
 1. Crear un plugin e a súa carpeta para poder chamar ficheiros 
