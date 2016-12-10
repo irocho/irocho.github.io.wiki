@@ -18,3 +18,11 @@ Pero non!!!!, xa que chegamos ata aquí mellor ir indo... ata chegar a Jekyll qu
 
 [[https://github.com/irocho/irocho.github.io/blob/master/imaxes/nome.png|alt=paso1]]
 
+Jekyll e GitHub permiten facer sitios web que teñan:
+* este wiki, 
+* as [páxinas .html bonitas con .css](https://github.com/irocho/irocho.github.io/wiki/1-P%C3%A1xinas-s%C3%B3-con-.html-e-.css)
+* un [blog](https://github.com/irocho/irocho.github.io/wiki/03-Constru%C3%ADndo-o-blog-con-Jekyll)
+* [colecións de ficheiros](https://github.com/irocho/irocho.github.io/wiki/10-crear-coleci%C3%B3ns) 
+
+Este wiki é o que fun facendo e na orde na que o fun facendo, pode que sexa boa idea ir paseniño!!
+
