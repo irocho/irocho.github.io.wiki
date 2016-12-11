@@ -6,6 +6,13 @@ Estupenda [esta páxina con vídeo e todo](http://jekyll.tips/jekyll-casts/intro
 
 ### Paseniño:
 
+Informamos ó `_config.yml` que imos crear unha coleción chamada *som*:
+```
+collections:
+  som:
+    output : true
+    permalink : /som/:path/
+```
 Crear na carpeta `_layouts/` o ficheiro `_layouts/page.html` que teña o contido:
 ```
 ---
