@@ -33,4 +33,6 @@ __esto entre dobres guións baixos__
 
 ![Cando sexa maior haberá unha imaxe aquí mismamente](/imaxes/logo.png)
 
-Fixen todo esto coa axuda da [estupenda chuleta](http://packetlife.net/media/library/16/Markdown.pdf)
+Fixen todo esto coa axuda da [estupenda chuleta](http://packetlife.net/media/library/16/Markdown.pdf) e con este [.pdf](http://packetlife.net/media/library/16/Markdown.pdf)
+
+Por se alguén quere un [cursiño](http://www.markdowntutorial.com/lesson/3/)
