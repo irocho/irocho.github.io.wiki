@@ -36,3 +36,8 @@ __esto entre dobres guións baixos__
 Fixen todo esto coa axuda da [estupenda chuleta](http://packetlife.net/media/library/16/Markdown.pdf) e con este [.pdf](http://packetlife.net/media/library/16/Markdown.pdf)
 
 Por se alguén quere un [cursiño](http://www.markdowntutorial.com/lesson/3/)
+
+## Kramdown
+
+O markdown quédase un tanto escaso e xa se inventou unha ampliación: [chuleta de kramdown](https://kramdown.gettalong.org/quickref.html#block-attributes)
+
