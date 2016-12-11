@@ -15,6 +15,11 @@ ou ben en Markdown:
 ![unha imaxe aquí mismamente](/imaxes/logo.png)
 ```
 
+Se quero que o texto flúa entre a imaxe:
+```
+<img align="right" src="/imaxes/capas.png">
+
+```
 ### Para que formen parte da plantilla:
 
 p.e. as frechas maila casiña:
