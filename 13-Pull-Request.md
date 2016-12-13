@@ -1,5 +1,6 @@
 Un pull request é unha petición para integrar as nosas propostas ou cambios de código a un proyecto.
 
+
 [Copio de aquí](https://styde.net/pull-request-en-github/)
 Cuando trabajas en un proyecto propio tal vez te baste con crear una nueva rama en el repositorio, hacer algunos cambios y posteriormente hacer un `merge` de esta rama en la rama _master_, por ejemplo puedes trabajar en crear el home de tu aplicación en una rama llamada “front-page” y una vez terminado, puedes incluirla en la rama master con
 ```
