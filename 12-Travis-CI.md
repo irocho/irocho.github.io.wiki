@@ -20,6 +20,7 @@ O ficheiro _Gemfile_  precisa engadir:
 
 ```
 source 'https://rubygems.org'
+gem "jekyll"
 gem 'github-pages'
 gem 'html-proofer'
 ```
@@ -28,17 +29,20 @@ _.travis.yml_ estará na raíz e terá a pinta:
 ```
 language: ruby
 rvm:
-  - 2.1
+  - 2.2.5
 script:
   - bundle exec jekyll build
   - bundle exec htmlproofer ./_site --only-4xx --check-favicon --check-html
 env:
   global:
     - NOKOGIRI_USE_SYSTEM_LIBRARIES=true # speeds up installation of html-proofer
+sudo: false # route your build to the container-based infrastructure for a faster build
 ```
 This will build your site into `_site` on the Travis server and then run [HTML proofer](https://github.com/gjtorikian/html-proofer) on the generated HTML.
 
+[Outra idea](https://jaicab.com/2016/04/05/travis-for-jekyll-on-github-pages/) pode ser crear a carpeta `script` e engadir o que vai arriba. Paso.
 
+### EHHHHH peta por todo... non puxen `alt=` nas imaxes Puuuf!!!
 
-
-Moi chula [https://www.raywenderlich.com/109418/travis-ci-tutorial](esta explicación para XCode)
+https://jekyllrb.com/docs/continuous-integration/
+Moi chula [https://www.raywenderlich.com/109418/travis-ci-tutorial](esta explicación para XCode e Pull Request)
