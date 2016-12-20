@@ -1,0 +1,1 @@
+http://allandenot.com/development/2015/01/11/blogging-like-a-dev-jekyll-github-prose-io.html
