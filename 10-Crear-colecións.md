@@ -48,7 +48,7 @@ title: Introdución
 
 Tal cual aquí vai o contido
 ```
-Facer o índice da coleción: no directorio raíz `som.html`que será:
+Facer o índice da coleción: no directorio raíz fabrico a carpeta `som/`e meto dentro dela `index.html`que será:
 ```
 ---
 layout: page
