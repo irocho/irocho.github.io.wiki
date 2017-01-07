@@ -54,6 +54,8 @@ Facer o índice da coleción: no directorio raíz fabrico a carpeta `som/`e meto
 layout: page
 title: som
 ---
+<span style="color: orange"><h2>Índice de anotacións de Sistemas Operativos Monoposto</h2> </span>
+
 {% for som in site.som %}
 	<div class="som">
 	   <h2><a href="{{ som.url }}">{{ som.title }}</a></h2>
