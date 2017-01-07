@@ -22,6 +22,7 @@ collections:
     output : true
     permalink : /som/:path/
 ```
+### Olliño cos tabuladores!!!!
 
 Crear na carpeta `_layouts/` o ficheiro `_layouts/som.html` co seguinte contido:
 
