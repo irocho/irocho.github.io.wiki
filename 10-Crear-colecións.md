@@ -69,6 +69,6 @@ Facer tantos ficheiros destes coma páxinas web.
 Facer un [git](https://github.com/irocho/irocho.github.io/wiki/9-Traballar-en-GitHub) e se tal levantar o [servidor local](https://github.com/irocho/irocho.github.io/wiki/8-Probas-en-local) ou ver en [http://irocho.github.io/som](http://irocho.github.io/som). _Nótese que non se pon o .html ó final_
 
 
-Para acceder á coleción paga a pena poñer unha ligazón no <nav> `_layouts/default.html`para que saia en todas partes
+Para acceder á coleción paga a pena poñer unha ligazón no `<nav>`dentro do `_layouts/default.html`para que saia en todas partes
 
 
