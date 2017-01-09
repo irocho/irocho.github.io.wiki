@@ -44,5 +44,10 @@ This will build your site into `_site` on the Travis server and then run [HTML p
 
 ### EHHHHH peta por todo... non puxen `alt=` nas imaxes Puuuf!!!
 
+Se quero deshabilitar travis podo poñer nos commit: (entre corchetes)
+```
+git commit -m "cambios menores [ci skip]"
+```
+
 https://jekyllrb.com/docs/continuous-integration/
 Moi chula [https://www.raywenderlich.com/109418/travis-ci-tutorial](esta explicación para XCode e Pull Request)
