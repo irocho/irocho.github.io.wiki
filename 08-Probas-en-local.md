@@ -8,9 +8,9 @@ ou ben
 
 Visualizar nun navegador con [http://localhost:4000/](http://localhost:4000/) 
 
-Non sei eu se o que se ve en local é o mesmo que cando se ve online??
-
 Actualizar a cada rato: caché de Chrome coñazo.
 
-Cando se modifique _config.yml cómpre reiniciar o servidor.
+Cando se modifique `_config.yml` cómpre reiniciar o servidor.
+
+No yaml de cada .md podo poñer `published: false` despois do título: non se ve online (travis peta) pero podo modificalo e velo en local
 
