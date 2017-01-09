@@ -39,16 +39,7 @@ layout: page
 </div>
 
 ```
-Fabricar unha carpeta (con _ antes do nome) onde van ir os ficheiros, eu chameina `_som/`
-Meter nela os ficheiros.md coa cabeceira:
-```
----
-layout: som
-title: Introdución
----
 
-Tal cual aquí vai o contido
-```
 Facer o índice da coleción: no directorio raíz fabrico a carpeta `som/`e meto dentro dela `index.html`que será:
 ```
 ---
@@ -63,6 +54,18 @@ title: som
 	</div>
 {% endfor %}
 ```
+Fabricar unha carpeta (con _ antes do nome) onde van ir os ficheiros, eu chameina `_som/`
+Meter nela os ficheiros.md coa cabeceira:
+```
+---
+layout: som
+title: Introdución
+published: true
+---
+
+Tal cual aquí vai o contido en markdown ou etiquetas html de cando en vez (remexido tamén cola).
+```
+Facer tantos ficheiros destes coma páxinas web.  
 Facer un [git](https://github.com/irocho/irocho.github.io/wiki/9-Traballar-en-GitHub) e se tal levantar o [servidor local](https://github.com/irocho/irocho.github.io/wiki/8-Probas-en-local) ou ver en [http://irocho.github.io/som](http://irocho.github.io/som). _Nótese que non se precisa poñer o .html ó final_
 
 
