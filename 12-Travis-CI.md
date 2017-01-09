@@ -42,7 +42,9 @@ This will build your site into `_site` on the Travis server and then run [HTML p
 
 [Outra idea](https://jaicab.com/2016/04/05/travis-for-jekyll-on-github-pages/) pode ser crear a carpeta `script` e engadir o que vai arriba. Paso.
 
-### EHHHHH peta por todo... non puxen `alt=` nas imaxes Puuuf!!!
+**EHHHHH peta por todo... non puxen `alt=` nas imaxes Puuuf!!!**
+
+## Deshabilitar travis
 
 Se quero deshabilitar travis podo poñer nos commit: (entre corchetes)
 ```
