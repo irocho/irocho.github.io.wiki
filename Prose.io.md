@@ -2,7 +2,7 @@ Para traballar no insti de cando en vez e sen precisar instalar nada nos equipos
 
 [prose.io](prose.io)
 
-Accede ó repositorio de GitHub e permite editar os .md incluso meter imaxes arrantrando. Barra de ferramentas á dereita en vertical e xa fai commit e constrúe o jelyll.
+Accede ó repositorio de GitHub e permite editar os .md incluso meter imaxes arrantrando. Barra de ferramentas á dereita en vertical e xa fai commit e constrúe o jekyll.
 
 Axuda:
 
