@@ -40,13 +40,13 @@ layout: page
 
 ```
 
-Facer o índice da coleción: no directorio raíz fabrico a carpeta `apartado/`e meto dentro dela `index.html`que será:
+Facer o índice da coleción: no directorio raíz fabrico a carpeta `apartado/`e meto dentro dela un `index.html`que será:
 ```
 ---
 layout: page
 title: apartado
 ---
-<span style="color: orange"><h2>Índice de anotacións </h2> </span>
+<span style="color: orange"><h2>Índice do novo tema </h2> </span>
 
 {% for apartado in site.apartado %}
 	<div class="apartado">
