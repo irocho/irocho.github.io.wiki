@@ -15,22 +15,22 @@ layout: default
 	{{ content }}
 </div>
 ```
-Informamos ó `_config.yml` que imos crear unha coleción chamada *som*:
+Informamos ó `_config.yml` que imos crear unha coleción chamada *apartado*:
 ```
 collections:
-  som:
+  apartado:
     output : true
-    permalink : /som/:path/
+    permalink : /apartado/:path/
 ```
 ### Olliño cos tabuladores!!!!
 
-Crear na carpeta `_layouts/` o ficheiro `_layouts/som.html` co seguinte contido:
+Crear na carpeta `_layouts/` o ficheiro `_layouts/apartado.html` co seguinte contido:
 
 ```
 ---
 layout: page
 ---
-<div class="som">
+<div class="apartado">
   <h2>{{ page.title }}</h2>
 
   <div class="blog-post spacing">
@@ -40,25 +40,25 @@ layout: page
 
 ```
 
-Facer o índice da coleción: no directorio raíz fabrico a carpeta `som/`e meto dentro dela `index.html`que será:
+Facer o índice da coleción: no directorio raíz fabrico a carpeta `apartado/`e meto dentro dela `index.html`que será:
 ```
 ---
 layout: page
-title: som
+title: apartado
 ---
 <span style="color: orange"><h2>Índice de anotacións de Sistemas Operativos Monoposto</h2> </span>
 
-{% for som in site.som %}
-	<div class="som">
-	   <h2><a href="{{ som.url }}">{{ som.title }}</a></h2>
+{% for apartado in site.apartado %}
+	<div class="apartado">
+	   <h2><a href="{{ apartado.url }}">{{ apartado.title }}</a></h2>
 	</div>
 {% endfor %}
 ```
-Fabricar unha carpeta (con _ antes do nome) onde van ir os ficheiros, eu chameina `_som/`
+Fabricar unha carpeta (con _ antes do nome) onde van ir os ficheiros, eu chameina `_apartado/`
 Meter nela os ficheiros.md coa cabeceira:
 ```
 ---
-layout: som
+layout: apartado
 title: Introdución
 published: true
 ---
