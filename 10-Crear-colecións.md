@@ -46,7 +46,7 @@ Facer o índice da coleción: no directorio raíz fabrico a carpeta `apartado/`e
 layout: page
 title: apartado
 ---
-<span style="color: orange"><h2>Índice de anotacións de Sistemas Operativos Monoposto</h2> </span>
+<span style="color: orange"><h2>Índice de anotacións </h2> </span>
 
 {% for apartado in site.apartado %}
 	<div class="apartado">
